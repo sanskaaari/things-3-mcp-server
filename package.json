@@ -1,0 +1,26 @@
+{
+  "name": "things3-helper",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "build": "tsc && chmod 755 build/index.js"
+  },
+  "dependencies": {
+    "@cfworker/json-schema": "^4.1.1",
+    "@modelcontextprotocol/server": "^2.0.0-alpha.2",
+    "pino": "^10.3.1",
+    "prettier": "^3.8.3",
+    "sqlite": "^5.1.1",
+    "zod": "4.4.1"
+  }
+}
